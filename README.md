@@ -1,4 +1,4 @@
-# 📺 Fire TV Camera Viewer
+# 📺Camera Viewer
 
 🌐 [🇺🇸 English](#en) | [🇲🇽 Español](#es)
 
