@@ -1,4 +1,4 @@
-package com.example.camaraviewer.ui.theme
+package com.maese.cameraviewer.ui.theme
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.Composable
