@@ -5,15 +5,15 @@ plugins {
 }
 
 android {
-    namespace = "com.example.camaraviewer"
+    namespace = "com.maese.cameraviewer"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.camaraviewer"
+        applicationId = "com.maese.cameraviewer"
         minSdk = 25
         targetSdk = 35
         versionCode = 1
-        versionName = "1.0"
+        versionName = "0.1.0"
 
     }
 

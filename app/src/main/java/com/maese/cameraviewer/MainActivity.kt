@@ -1,4 +1,4 @@
-package com.example.camaraviewer
+package com.maese.cameraviewer
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -11,7 +11,7 @@ import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.Surface
-import com.example.camaraviewer.ui.theme.CamaraViewerTheme
+import com.maese.cameraviewer.ui.theme.CamaraViewerTheme
 
 class MainActivity : ComponentActivity() {
     @OptIn(ExperimentalTvMaterial3Api::class)
