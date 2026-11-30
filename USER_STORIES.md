@@ -60,6 +60,8 @@ Each story maps to one GitHub Issue. Copy the title as the issue title and the r
 - [ ] I can edit and delete an existing camera.
 - [ ] An "Advanced mode" lets me type an RTSP URL manually for cameras without ONVIF.
 - [ ] Everything can be done with the TV remote and on-screen keyboard.
+- [ ] The app declares the `INTERNET` permission in `AndroidManifest.xml` (without it, neither ONVIF nor RTSP can connect).
+- [ ] A `network_security_config` allows cleartext HTTP, because ONVIF uses `http://` and Android blocks that traffic by default (targetSdk 28+). The app only communicates with devices on the local network.
 
 ---
 
@@ -113,6 +115,7 @@ Each story maps to one GitHub Issue. Copy the title as the issue title and the r
 - [ ] Passwords are stored encrypted (Android Keystore), never in plain text.
 - [ ] The configuration persists after closing the app and restarting the Fire TV.
 - [ ] I can change the order in which cameras appear in the grid.
+- [ ] Automatic backup is disabled (`android:allowBackup="false"`, and `dataExtractionRules` excludes the data on Android 12+), because Keystore keys are never backed up and restored passwords could not be decrypted.
 
 ---
 
@@ -249,6 +252,8 @@ Cada historia corresponde a un Issue de GitHub. Copia el título como título de
 - [ ] Puedo editar y eliminar una cámara ya agregada.
 - [ ] Un "Modo avanzado" me permite escribir una URL RTSP a mano para cámaras sin ONVIF.
 - [ ] Todo se puede hacer con el control remoto y el teclado en pantalla.
+- [ ] La app declara el permiso `INTERNET` en `AndroidManifest.xml` (sin él no se pueden conectar ni ONVIF ni RTSP).
+- [ ] Un `network_security_config` permite HTTP sin cifrar, porque ONVIF usa `http://` y Android bloquea ese tráfico por defecto (targetSdk 28+). La app solo se comunica con dispositivos de la red local.
 
 ---
 
@@ -302,6 +307,7 @@ Cada historia corresponde a un Issue de GitHub. Copia el título como título de
 - [ ] Las contraseñas se guardan cifradas (Android Keystore), nunca en texto plano.
 - [ ] La configuración se mantiene después de cerrar la app y de reiniciar el Fire TV.
 - [ ] Puedo cambiar el orden en que aparecen las cámaras en el mosaico.
+- [ ] El respaldo automático está desactivado (`android:allowBackup="false"`, y `dataExtractionRules` excluye los datos en Android 12+), porque las llaves del Keystore nunca se respaldan y las contraseñas restauradas no se podrían descifrar.
 
 ---
 
