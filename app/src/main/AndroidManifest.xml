@@ -12,6 +12,7 @@
         android:required="false" />
 
     <application
+        android:name=".CameraViewerApplication"
         android:allowBackup="false"
         android:banner="@mipmap/ic_launcher"
         android:dataExtractionRules="@xml/data_extraction_rules"
