@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">Camara Viewer</string>
+
+    <!-- Mosaic -->
+    <plurals name="mosaic_camera_count">
+        <item quantity="one">%d cámara</item>
+        <item quantity="other">%d cámaras</item>
+    </plurals>
+    <string name="mosaic_empty_title">Aún no tienes cámaras</string>
+    <string name="mosaic_empty_body">Agrega tu primera cámara con su dirección IP, usuario y contraseña.</string>
+    <string name="mosaic_add_camera">Agregar cámara</string>
+
+    <!-- Add camera -->
+    <string name="add_camera_title">Agregar cámara</string>
 </resources>
