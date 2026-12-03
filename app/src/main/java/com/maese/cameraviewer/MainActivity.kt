@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     shape = RectangleShape,
                 ) {
-                    AppNavHost()
+                    AppNavHost(container = (application as CameraViewerApplication).container)
                 }
             }
         }
