@@ -1,0 +1,4 @@
+<resources>
+    <!-- Window background before Compose draws (avoids a white flash). Same as Background in Color.kt. -->
+    <color name="graphite_background">#FF0B0E13</color>
+</resources>
