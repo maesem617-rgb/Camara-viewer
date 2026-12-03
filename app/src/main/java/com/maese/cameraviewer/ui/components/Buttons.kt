@@ -83,6 +83,30 @@ fun SecondaryButton(
     )
 }
 
+/**
+ * Low-emphasis action shown as amber text (e.g. "Advanced mode"). Focused: amber background +
+ * ring, like any other button, so the focus is always visible.
+ */
+@Composable
+fun LinkButton(
+    text: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+) {
+    AppButton(
+        text = text,
+        onClick = onClick,
+        modifier = modifier,
+        enabled = enabled,
+        icon = null,
+        containerColor = Color.Transparent,
+        contentColor = Accent,
+        border = null,
+        ringGap = 0.dp,
+    )
+}
+
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
 private fun AppButton(
@@ -134,7 +158,7 @@ private fun AppButton(
             if (icon != null) {
                 Icon(painter = icon, contentDescription = null, modifier = Modifier.size(22.dp))
             }
-            Text(text = text, style = MaterialTheme.typography.labelLarge)
+            Text(text = text, style = MaterialTheme.typography.labelLarge, maxLines = 1, softWrap = false)
         }
     }
 }

@@ -1,4 +1,4 @@
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name">Camara Viewer</string>
 
     <!-- Mosaic -->
@@ -9,7 +9,61 @@
     <string name="mosaic_empty_title">Aún no tienes cámaras</string>
     <string name="mosaic_empty_body">Agrega tu primera cámara con su dirección IP, usuario y contraseña.</string>
     <string name="mosaic_add_camera">Agregar cámara</string>
+    <string name="mosaic_manual_url">URL RTSP manual</string>
 
-    <!-- Add camera -->
+    <!-- Camera form -->
     <string name="add_camera_title">Agregar cámara</string>
+    <string name="edit_camera_title">Editar cámara</string>
+    <string name="camera_form_intro">Escribe los datos que configuraste en la app de tu cámara. La app encuentra el video sola (ONVIF).</string>
+    <string name="camera_form_intro_advanced">Para cámaras sin ONVIF: escribe la URL RTSP completa. Si la URL ya incluye el usuario y la contraseña, puedes dejar esos campos vacíos.</string>
+    <string name="field_name">Nombre</string>
+    <string name="field_name_placeholder">Por ejemplo: Entrada</string>
+    <string name="field_ip">Dirección IP</string>
+    <string name="field_ip_placeholder">192.168.1.20</string>
+    <string name="field_rtsp_url">URL RTSP</string>
+    <string name="field_rtsp_url_placeholder" tools:ignore="Typos">rtsp://192.168.1.20:554/stream1</string>
+    <string name="field_username">Usuario</string>
+    <string name="field_username_optional">Usuario (opcional)</string>
+    <string name="field_password">Contraseña</string>
+    <string name="field_password_optional">Contraseña (opcional)</string>
+    <string name="field_onvif_port">Puerto ONVIF</string>
+    <string name="field_onvif_port_helper">Opcional · se detecta automáticamente</string>
+    <string name="password_show">Mostrar</string>
+    <string name="password_hide">Ocultar</string>
+    <string name="action_test_and_save">Probar y guardar</string>
+    <string name="action_testing">Probando…</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_advanced_mode">Modo avanzado (URL RTSP)</string>
+    <string name="action_onvif_mode">Volver al modo normal (ONVIF)</string>
+
+    <!-- Validation errors -->
+    <string name="error_required">Este campo es obligatorio.</string>
+    <plurals name="error_name_too_long">
+        <item quantity="one">El nombre puede tener máximo %d carácter.</item>
+        <item quantity="other">El nombre puede tener máximo %d caracteres.</item>
+    </plurals>
+    <string name="error_invalid_ip">Escribe una IP válida, por ejemplo 192.168.1.20 (4 números del 0 al 255, sin ceros a la izquierda).</string>
+    <string name="error_invalid_port">El puerto debe ser un número del 1 al 65535.</string>
+    <string name="error_invalid_rtsp_url">La URL debe empezar con rtsp:// e incluir la dirección de la cámara, sin espacios.</string>
+
+    <!-- Connection test -->
+    <string name="connection_test_title">PRUEBA DE CONEXIÓN</string>
+    <string name="step_camera_found">Cámara encontrada</string>
+    <string name="step_credentials">Usuario y contraseña</string>
+    <string name="step_video_profiles">Calidades de video</string>
+    <string name="step_receiving_video">Recibiendo video</string>
+    <string name="step_status_pending">pendiente</string>
+    <string name="step_status_running">en curso</string>
+    <string name="step_status_success">correcto</string>
+    <string name="step_status_error">error</string>
+    <string name="connection_error_not_found">No se encontró la cámara. Revisa que la IP sea correcta y que la cámara esté encendida y en la misma red.</string>
+    <string name="connection_error_wrong_credentials">Usuario o contraseña incorrectos. Usa los que configuraste en la app de la cámara.</string>
+    <string name="connection_error_no_onvif">La cámara no responde por ONVIF. Actívalo en la app del fabricante o usa el modo avanzado (URL RTSP).</string>
+    <string name="preview_placeholder">Vista previa disponible en US-02</string>
+
+    <!-- Delete confirmation -->
+    <string name="delete_title">¿Eliminar cámara?</string>
+    <string name="delete_body">Se eliminará «%s». Esta acción no se puede deshacer.</string>
 </resources>

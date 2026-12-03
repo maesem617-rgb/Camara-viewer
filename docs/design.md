@@ -65,6 +65,8 @@
 | Primary button | `ui/components/Buttons.kt` → `PrimaryButton` | Amber background, `#0B0E13` text; amber ring + glow when focused |
 | Secondary button | `ui/components/Buttons.kt` → `SecondaryButton` | `#141922` background, `#2C3440` border; amber background + ring when focused |
 | Focus ring | `ui/components/FocusRing.kt` | 3dp amber ring + soft glow |
+| Link button | `ui/components/Buttons.kt` → `LinkButton` | Amber text; amber background + ring when focused |
+| Text field | `ui/components/AppTextField.kt` → `AppTextField` | `#141922` field, `#2C3440` border (red `#FF5A5F` with an error), 56dp high, amber ring when focused. Up/down move between fields; OK opens the on-screen keyboard (moving the focus does not) |
 
 ---
 ---
@@ -130,6 +132,8 @@
 | Botón primario | `ui/components/Buttons.kt` → `PrimaryButton` | Fondo ámbar, texto `#0B0E13`; borde ámbar + brillo con foco |
 | Botón secundario | `ui/components/Buttons.kt` → `SecondaryButton` | Fondo `#141922`, borde `#2C3440`; fondo ámbar + borde con foco |
 | Anillo de foco | `ui/components/FocusRing.kt` | Borde ámbar de 3dp + brillo suave |
+| Botón enlace | `ui/components/Buttons.kt` → `LinkButton` | Texto ámbar; fondo ámbar + borde con foco |
+| Campo de texto | `ui/components/AppTextField.kt` → `AppTextField` | Campo `#141922`, borde `#2C3440` (rojo `#FF5A5F` si hay error), 56dp de alto, borde ámbar con foco. Arriba/abajo se mueven entre campos; OK abre el teclado en pantalla (mover el foco no lo abre) |
 
 ---
 
